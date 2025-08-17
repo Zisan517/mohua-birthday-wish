@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: #101a43;
+  overflow: hidden;
+}
+
+#background {
+  position: relative;
+  width: 900px;
+  height: 500px;
+  margin: 40px auto;
+  background: #101a43;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.3);
+  overflow: hidden;
+}
+
+#scene {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+}
+
+#heart-btn {
+  position: absolute;
+  left: 140px;
+  top: 180px;
+  cursor: pointer;
+  z-index: 2;
+  text-align: center;
+  transition: opacity 0.6s;
+}
+
+#heart-btn .heart {
+  font-size: 40px;
+  display: block;
+}
+
+#heart-btn .heart-text {
+  color: #f7cbd2;
+  font-size: 18px;
+  margin-top: 4px;
+  text-shadow: 0 2px 7px #0004;
+}
+
+.fade-in {
+  opacity: 1;
+  transition: opacity 0.6s;
+}
+
+.fade-out {
+  opacity: 0;
+  transition: opacity 0.6s;
+}
+
+#notes {
+  position: absolute;
+  left: 250px;
+  top: 250px;
+  z-index: 5;
+  width: 350px;
+}
+
+.note {
+  background: rgba(255,255,255,0.92);
+  border-radius: 10px;
+  padding: 18px 22px;
+  margin-bottom: 12px;
+  font-size: 18px;
+  color: #2b2857;
+  box-shadow: 0 2px 12px #0001;
+  animation: noteFadeIn 1.2s;
+}
+
+@keyframes noteFadeIn {
+  0% { opacity: 0; transform: translateY(12px);}
+  100% { opacity: 1; transform: translateY(0);}
+}
